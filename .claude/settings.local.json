@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/snake/.claude.json\" \"C:/Users/snake/.claude/settings.json\" \"C:/Users/snake/.claude/mcp.json\" 2>&1)"
+    ]
+  }
+}
